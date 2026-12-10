@@ -1,0 +1,87 @@
+{
+  "products": {
+    "whey": {
+      "name": "Сывороточный протеин",
+      "price": 2490,
+      "sellerId": "nutrition",
+      "categories": ["protein", "featured", "hidden-sale"]
+    },
+    "creatine": {
+      "name": "Креатин моногидрат",
+      "price": 1290,
+      "sellerId": "nutrition",
+      "categories": ["nutrition"]
+    },
+    "tshirt": {
+      "name": "Тренировочная футболка",
+      "price": 1990,
+      "sellerId": "merch",
+      "categories": ["merch"]
+    },
+    "shaker": {
+      "name": "Шейкер",
+      "price": 490,
+      "sellerId": "merch",
+      "categories": ["merch"]
+    }
+  },
+  "categories": {
+    "nutrition": {
+      "parentId": null,
+      "hidden": false,
+      "promotions": [
+        {"percent": 10, "startsOn": "2026-12-01", "endsOn": "2026-12-31"}
+      ]
+    },
+    "protein": {
+      "parentId": "nutrition",
+      "hidden": false,
+      "promotions": []
+    },
+    "featured": {
+      "parentId": null,
+      "hidden": false,
+      "promotions": [
+        {"percent": 15, "startsOn": "2026-12-01", "endsOn": "2026-12-31"}
+      ]
+    },
+    "hidden-sale": {
+      "parentId": null,
+      "hidden": true,
+      "promotions": [
+        {"percent": 40, "startsOn": "2026-12-01", "endsOn": "2026-12-31"}
+      ]
+    },
+    "merch": {
+      "parentId": null,
+      "hidden": false,
+      "promotions": []
+    }
+  },
+  "promoCodes": {
+    "WINTER10": {
+      "percent": 10,
+      "startsOn": "2026-12-01",
+      "endsOn": "2026-12-31",
+      "minSubtotal": 4000
+    },
+    "HELLO7": {
+      "percent": 7,
+      "startsOn": "2026-01-01",
+      "endsOn": "2027-12-31"
+    }
+  },
+  "sellers": {
+    "nutrition": {"name": "ООО «Спорт Рацион»"},
+    "merch": {"name": "ООО «Движение»"}
+  },
+  "delivery": {
+    "standard": 350,
+    "express": 690
+  },
+  "deliverySellerId": "merch",
+  "reward": {
+    "threshold": 5000,
+    "giftProductId": "shaker"
+  }
+}

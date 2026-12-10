@@ -1,0 +1,52 @@
+{
+    "name": "shop/cart-quote",
+    "description": "Cart pricing API on Yii2 and PostgreSQL",
+    "type": "project",
+    "require": {
+        "php": "~8.3.0",
+        "ext-pdo": "*",
+        "ext-pdo_pgsql": "*",
+        "swagger-api/swagger-ui": "5.36.0",
+        "yiisoft/yii2": "~2.0.55"
+    },
+    "replace": {
+        "bower-asset/jquery": ">=1.11.0",
+        "bower-asset/inputmask": ">=3.2.0",
+        "bower-asset/punycode": ">=1.3.0",
+        "bower-asset/yii2-pjax": ">=2.0.0"
+    },
+    "repositories": [
+        {
+            "type": "package",
+            "package": {
+                "name": "swagger-api/swagger-ui",
+                "version": "5.36.0",
+                "dist": {
+                    "type": "tar",
+                    "url": "https://registry.npmjs.org/swagger-ui-dist/-/swagger-ui-dist-5.36.0.tgz",
+                    "shasum": "d5805b115efd5406d8d3987096fcf6b31519f590"
+                }
+            }
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Shop\\Application\\": "application/",
+            "Shop\\Domain\\": "domain/",
+            "Shop\\Infrastructure\\": "infrastructure/",
+            "Shop\\Modules\\Api\\": "modules/api/",
+            "Shop\\Modules\\Api\\Controllers\\": "modules/api/controllers/",
+            "Shop\\Modules\\Admin\\": "modules/admin/",
+            "Shop\\Modules\\Admin\\Controllers\\": "modules/admin/controllers/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "yiisoft/yii2-composer": true
+        },
+        "sort-packages": true
+    },
+    "scripts": {
+        "test": "@php tests/run.php"
+    }
+}
